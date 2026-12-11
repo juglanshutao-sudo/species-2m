@@ -5,5 +5,5 @@ __pycache__/
 Thumbs.db
 
 # Generated static site output (built automatically in CI / Cloudflare Pages, or locally via python scripts/build_species_100b.py)
-dist/
-index.html
+/dist/
+/index.html
